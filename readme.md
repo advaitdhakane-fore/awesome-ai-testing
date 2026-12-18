@@ -30,6 +30,7 @@ Platforms where an agent explores an app, or works from a goal, then produces or
 - [Autosana](https://autosana.ai/) - Natural-language end-to-end tests for mobile and web, built to work alongside coding agents.
 - [Detektra](https://detektra.ai/) - Autonomous QA agent that tests user journeys starting from a URL.
 - [KaneAI](https://www.testmuai.com/kane-ai/) - Testing agent from TestMu AI (formerly LambdaTest) that writes and runs tests from natural language on web and mobile.
+- [Klarent](https://klarent.ai/) - QA agents for web and mobile app e2e self healing tests.
 - [Momentic](https://momentic.ai/) - AI QA agent and agentic tests for web and mobile, with a CLI and an MCP server.
 - [QA.tech](https://qa.tech/) - Goal-based AI agents for exploratory and pull-request testing.
 - [SanityCheck](https://www.sanitycheck.dev/) - Describe a test in one sentence and an agent runs it in a cloud browser.
